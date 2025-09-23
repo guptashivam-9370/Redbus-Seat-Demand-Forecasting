@@ -12,19 +12,6 @@ This project was developed for the Analytics Vidhya Hackathon, focusing on predi
 - **Validation Strategy**: Time-based split (last 10% of training data)
 - **Industry Impact**: Helps bus operators optimize capacity planning and pricing strategies
 
-## 📁 Project Structure
-
-```
-redbus-demand-forecasting/
-├── Redbus Seat Demand Forecasting.ipynb    # Main notebook with complete pipeline
-├── data/                                   # Data files (not included in repo)
-│   ├── train.csv
-│   ├── test.csv
-│   ├── transactions.csv
-│   └── sample_submission.csv
-└── README.md
-```
-
 ## 🔧 Technology Stack
 
 - **Python 3.8+**
